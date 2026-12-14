@@ -30,10 +30,10 @@ export function fibsRec(number) {
     const fibonacciArray = fibsRec(number - 1);
     const length = fibonacciArray.length;
 
-    const previous = fibonacciArray[length - 1];
-    const current = fibonacciArray[length - 2];
+    const last = fibonacciArray[length - 1];
+    const secondLast = fibonacciArray[length - 2];
 
-    fibonacciArray.push(previous + current);
+    fibonacciArray.push(last + secondLast);
 
     return fibonacciArray;
 }
